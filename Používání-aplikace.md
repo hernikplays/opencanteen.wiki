@@ -29,6 +29,6 @@ Stejným způsobem můžete jídlo z burzy odstranit, akorát se již nezobrazí
 ## Objednání cizího jídla z burzy
 <a href="https://play-lh.googleusercontent.com/H2q0OuS712KHt5wFO5FTmzJEnLKyOeTtEOMWEBnNgs_EMPkdSY_iZZcYaDMBY60tn5k=w3072-h1422" target="_blank"><img height="300" src="https://play-lh.googleusercontent.com/H2q0OuS712KHt5wFO5FTmzJEnLKyOeTtEOMWEBnNgs_EMPkdSY_iZZcYaDMBY60tn5k=w3072-h1422"></a>
 
-**VAROVÁNÍ: Podle stavu #1 nemusí objednávání burzy stále fungovat!**
+**VAROVÁNÍ: Burza momentálně [nemusí být funkční](https://github.com/hernikplays/opencanteen/issues/1)!**
 
 Nachází-li se v burze nějaké jídlo, které lze objednat, zobrazí se v seznamu s tlačítkem `Objednat`. Po kliknutí se zobrazí zpráva o úspěšnosti operace.
